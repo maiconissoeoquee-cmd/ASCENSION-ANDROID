@@ -1,0 +1,36 @@
+# Build outputs
+/build/
+/out/
+/.gradle/
+**/.cxx/
+**/build/
+*.apk
+*.aab
+*.aar
+*.so
+*.o
+*.a
+*.class
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+
+# Generated/imported intermediates
+assets/_cache/
+assets/_generated/
+*.blend1
+*.tmp
+*.log
